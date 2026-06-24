@@ -97,6 +97,8 @@ class AppTheme {
         hintStyle: GoogleFonts.poppins(color: AppColors.textSecondaryLight),
       ),
     );
+
+
   }
 
   static ThemeData dark() {
